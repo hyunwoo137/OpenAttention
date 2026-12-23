@@ -2,7 +2,7 @@
 
 # OpenAttention: One Percent Is Enough with Tail Proxies
 
-[**Paper (arXiv:2610.30951)**](https://arxiv.org/abs/2610.30951) · [**Project page**](https://hyunwoo137.github.io/OpenAttention/)
+**ICLR 2027** · [**Paper (arXiv:2610.30951)**](https://arxiv.org/abs/2610.30951) · [**Project page**](https://hyunwoo137.github.io/OpenAttention/)
 
 <p align="center">
   <img src="assets/demo.gif" width="880" alt="Dense attention vs OpenAttention, side by side, generating from a 30K-token document">
@@ -239,11 +239,11 @@ timestamp per token; the renderer replays both runs side by side in real time.
 If you find OpenAttention useful, please cite:
 
 ```bibtex
-@article{yu2026openattention,
-  title   = {OpenAttention: One Percent Is Enough with Tail Proxies},
-  author  = {Yu, Hyunwoo and Lee, Jongbeom and Kim, Hyunbin and Park, Sungjun and Choi, Jaemin and Yang, Jincheol and Moon, Seunghun and Hyun, Bongjoon and Sohn, Kyomin and Kong, Kyeongbo and Kang, Suk-Ju},
-  journal = {arXiv preprint arXiv:2610.30951},
-  year    = {2026}
+@inproceedings{yu2027openattention,
+  title     = {OpenAttention: One Percent Is Enough with Tail Proxies},
+  author    = {Yu, Hyunwoo and Lee, Jongbeom and Kim, Hyunbin and Park, Sungjun and Choi, Jaemin and Yang, Jincheol and Moon, Seunghun and Hyun, Bongjoon and Sohn, Kyomin and Kong, Kyeongbo and Kang, Suk-Ju},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
 
